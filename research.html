@@ -9,7 +9,7 @@
     />
     <title>Research | Jeremy Jiajing Chen</title>
     <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/styles.css?v=27" />
+    <link rel="stylesheet" href="assets/styles.css?v=32" />
     <script src="assets/navigation.js?v=2" defer></script>
   </head>
   <body class="research-page">
@@ -36,10 +36,11 @@
             <span class="paper-summary">
               <span class="paper-title">
                 Estimating shipping emissions with incomplete vessel
-                information: A dual-scale uncertainty framework
+                information: A dual-scale framework accounting for vessel- and
+                fleet-level uncertainties
               </span>
               <span class="paper-authors">
-                With H. Lei, S. Jia, and A. K. H. Lau
+                With H. Lei, S. Jia, and A.&nbsp;K.&nbsp;H.&nbsp;Lau
               </span>
               <span class="paper-status">Working paper</span>
             </span>
@@ -47,26 +48,20 @@
           </summary>
           <div class="paper-details">
             <p>
-              AIS-based emissions inventories require ship type and technical
-              specifications that are missing or unreliable for many observed
-              vessels. Existing methods complete these fields one vessel at a
-              time, keep a single completed record, and assume a fixed fleet
-              composition. Dual-Scale Uncertainty-Aware Learning for Ship
-              Emissions Estimation (DUAL-SEE) instead recovers ship type and
-              technical specifications jointly from AIS behaviour and whatever
-              information a vessel already has, retains multiple plausible
-              profiles, and propagates uncertainty at both the vessel and the
-              fleet level. Across 135 cases spanning nine information-loss
-              scenarios, DUAL-SEE achieved a mean absolute inventory error of
-              7.21%, roughly 34% below the best deterministic benchmark, with
-              better interval quality than the sampling comparison. Applied to
-              the 2025 Pearl River Delta fleet, vessels with incomplete
-              information made up 87.8% of AIS-visible traffic and contributed
-              an estimated 80.9%&ndash;83.8% of regional emissions, while
-              fleet-level uncertainty accounted for 96.60%&ndash;97.74% of the
-              variance in regional totals&mdash;showing that fleet composition,
-              rather than individual vessel ambiguity, dominates inventory
-              uncertainty under incomplete vessel information.
+              Shipping emissions estimates depend on ship type and technical
+              specifications, which are often missing from Automatic
+              Identification System (AIS) records. Several profiles may fit
+              an individual vessel, and the mix of ship types across vessels
+              with missing information is also uncertain. Our method, DUAL-SEE,
+              uses AIS behaviour and available vessel characteristics to infer
+              plausible profiles for each ship. It then estimates emissions
+              under different fleet compositions. Across 135 controlled cases, the
+              mean absolute error in total emissions was 7.2%, about 34% lower
+              than for the best method that assigns one profile per vessel.
+              In the 2025 Pearl River Delta inventory, 87.8% of vessels had
+              incomplete information. Uncertainty about the mix of ship types
+              accounted for most of the variation in regional emissions
+              estimates.
             </p>
           </div>
         </details>
@@ -79,8 +74,8 @@
                 origin&ndash;destination pairs in 2025
               </span>
               <span class="paper-authors">
-                With X. Chen, H. Lei, G. Li, K. J. D. Chan, S. Chen,
-                J. W. M. Chan, and A. K. H. Lau
+                With X. Chen, H. Lei, G. Li, K.&nbsp;J.&nbsp;D.&nbsp;Chan,
+                S. Chen, J.&nbsp;W.&nbsp;M.&nbsp;Chan, and A.&nbsp;K.&nbsp;H.&nbsp;Lau
               </span>
               <span class="paper-status">Working paper</span>
             </span>
@@ -91,19 +86,21 @@
               Weather encountered at sea depends on where and when vessels
               travel. We present a global dataset of tropical cyclone proximity
               and wave conditions encountered by internationally operating
-              merchant vessels in 2025. Using hourly Automatic Identification
-              System (AIS)-derived positions, we reconstructed trajectories for
-              over 1.1 million voyages by approximately 34,000 vessels and
-              matched them to cyclone tracks and wave reanalysis. Monthly tables
-              for directed country pairs and coded city pairs report cyclone
-              exposure, mean significant wave height and high-wave exposure by
-              vessel type and departure month. They also report sample sizes,
+              merchant vessels on voyages departing in 2025. Using hourly
+              positions from the Automatic Identification System (AIS), we
+              reconstructed over 1.1 million voyages by approximately 34,000
+              vessels and matched their paths to cyclone tracks and wave
+              reanalysis. For each country or city pair, monthly tables report
+              cyclone exposure, mean significant wave height and high-wave
+              exposure by direction of travel, vessel type and departure
+              month. They also report sample sizes,
               data availability and exposure ranges associated with unknown
-              vessel positions. Comparison with higher-frequency AIS data shows
-              agreement in 97.6&ndash;99.1% of hours flagged as exposed by either
-              source across the cyclone and high-wave measures. The tables can
-              be linked to shipping performance, port activity and trade data
-              to study transport reliability and maritime trade.
+              vessel positions. In the validation sample, hourly and
+              higher-frequency AIS data agreed on exposure in
+              97.6&ndash;99.1% of hours flagged by either source across the
+              cyclone and high-wave measures. Researchers can link the tables
+              to shipping performance, port activity and trade data to study
+              transport reliability and maritime trade.
             </p>
           </div>
         </details>
@@ -117,7 +114,7 @@
                 coordinated development
               </span>
               <span class="paper-authors">
-                With K. J. D. Chan and A. K. H. Lau
+                With K. J. D. Chan, G. Li, and A.&nbsp;K.&nbsp;H.&nbsp;Lau
               </span>
               <span class="paper-status">Working paper</span>
             </span>
@@ -125,31 +122,19 @@
           </summary>
           <div class="paper-details">
             <p>
-              Green shipping corridors are expected to make green fuel available
-              to ships and to bring early fuel demand together for suppliers. As
-              announced initiatives multiply, how well they perform these
-              functions depends on how they work together as a network, a
-              perspective that has received little attention. We develop C-TIDE
-              (Corridor Tracing of Itineraries, Demand, and Energy), a framework
-              that matches each leg of recorded vessel itineraries to the
-              initiatives it serves, tracks green fuel from supply ports to the
-              legs on which it is used, and measures green-fuel accessibility and
-              demand aggregation. We apply it to all 21 announced initiatives
-              relevant to container shipping and a full year of global movements
-              of 5,747 container ships in 2025, with a scenario centred on the
-              larger vessels likely to use green methanol first. The initiatives
-              operate as one network that shares vessels and ports. Their 37
-              supply ports, clustered in Eastern Asia, Europe, and Northern
-              America, could potentially meet 77% of these vessels' energy
-              demand, more than half of it outside the designated port pairs,
-              and concentrate corridor demand at a few ports. Within the same
-              size limits, placing supply ports in regions where the announced
-              network has few or no supply ports raised both measures by about
-              22%, whereas pairing the existing supply ports differently did not.
-              The two measures trade off unevenly, and expansion that pairs
-              existing supply ports with ports in new regions improves both. The
-              results provide an evidence base for planning future green
-              shipping corridors as a network.
+              Ships often serve several green shipping corridors and can use
+              fuel bought in one corridor on other routes. We developed C-TIDE
+              to trace where ships could refuel and where they would use that
+              fuel. We matched the 2025 movements of 5,747 container ships to
+              21 announced corridor initiatives. In a scenario where larger
+              ships adopt green methanol first, the 37 proposed supply ports
+              could meet 77% of those ships&rsquo; energy demand. More than
+              half of that fuel would be used outside the designated port
+              pairs. Spreading supply ports across more regions could improve
+              access to green fuel and give suppliers a larger market without
+              increasing the number of supply ports or port pairs. These
+              findings show why corridor planners need to consider where
+              vessels travel beyond each port pair.
             </p>
           </div>
         </details>
@@ -160,7 +145,10 @@
         <h2 id="work-in-progress">Work in progress</h2>
 
         <article class="work-entry">
-          <h3>A new storm has emerged: Conflict, shipping, and trade</h3>
+          <h3>
+            Trade losses and rising winter wave risk on conflict-driven
+            shipping detours
+          </h3>
           <p class="paper-authors">With X. Chen and A. K. H. Lau</p>
         </article>
 
@@ -188,26 +176,32 @@
                 Y. Chen, Y. Zhang, H. Lei, X. Li, J. W. M. Chan, and
                 A. K. H. Lau
               </span>
-              <span class="paper-status">ACS ES&amp;T Air (forthcoming)</span>
+              <span class="paper-status">
+                ACS ES&amp;T Air, 3(12),
+                <span class="page-range">3525&ndash;3537, 2026</span>
+              </span>
             </span>
             <span class="chevron" aria-hidden="true"></span>
           </summary>
           <div class="paper-details">
             <p>
-              High-frequency Automatic Identification System data are often
-              thinned to reduce the computational cost of building shipping
-              emission inventories, but the resulting bias is not well
-              understood. Using records from more than 5,000 vessels in
-              China&rsquo;s Greater Bay Area, this study quantifies how temporal
-              subsampling affects emission estimates across vessel classes and
-              traces those errors into air quality simulations. The results
-              show systematic, interval-dependent emission underestimation,
-              driven primarily by lost reconstructed activity time. Although
-              regional-average concentration changes are modest, localized
-              underestimation of NO<sub>x</sub> and SO<sub>2</sub> can reach
-              approximately 40% near ports and shipping fairways, potentially
-              obscuring pollution hotspots relevant to exposure assessment and
-              coastal mitigation.
+              Researchers often keep only a fraction of Automatic
+              Identification System (AIS) records to reduce the cost of
+              estimating shipping emissions. Using data from more than 5,000
+              vessels in China&rsquo;s Greater Bay Area, we tested how the
+              interval between retained observations affects emissions
+              estimates. Longer intervals led to larger underestimates, mainly
+              because dropping observations at the start and end of each
+              trajectory shortened the time represented in the inventory.
+              In air quality simulations, hourly sampling lowered estimated
+              NO<sub>x</sub> and SO<sub>2</sub> concentrations much more in
+              some locations near ports and shipping lanes than the regional
+              averages suggested.
+            </p>
+            <p>
+              <a href="https://doi.org/10.1021/acsestair.6c00320"
+                >Read the article in ACS ES&amp;T Air</a
+              >
             </p>
           </div>
         </details>
@@ -336,6 +330,21 @@
 
         <article class="conference-entry">
           <h3>
+            Maritime electrification in Hong Kong: Energy-system implications
+            and air-quality benefits
+          </h3>
+          <p class="conference-authors">
+            <strong>J. Chen</strong>, Y. Chen, K. J. D. Chan, and A.&nbsp;K.&nbsp;H.&nbsp;Lau
+          </p>
+          <p class="conference-status">
+            Poster presentation, American Geophysical Union 2026 Annual
+            Meeting, San&nbsp;Francisco,&nbsp;CA
+            (<a href="https://studio.m-anage.com/agu/agu26/meetingapp.cgi/Paper/2080378">GC51N-0974</a>)
+          </p>
+        </article>
+
+        <article class="conference-entry">
+          <h3>
             Shipping emissions reduction and decarbonization potential in
             China&rsquo;s Greater Bay Area through green corridors
           </h3>
@@ -343,8 +352,8 @@
             <strong>J. Chen</strong>, G. Li, Y. Zhang, and A. K. Lau
           </p>
           <p class="conference-status">
-            Oral presentation, American Geophysical Union 2024 Fall
-            Annual Meeting
+            Oral presentation, American Geophysical Union 2024 Annual
+            Meeting, Washington,&nbsp;DC
           </p>
         </article>
       </section>
