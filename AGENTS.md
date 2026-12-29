@@ -55,7 +55,7 @@ Use the same expandable paper-entry structure for `Working Papers` and
 1. Paper title
 2. Author line
 3. Status or publication citation
-4. A concise abstract-style description in the expanded panel
+4. An expandable `Abstract` panel with the text specified for that section
 
 Apply these rules consistently:
 
@@ -64,18 +64,24 @@ Apply these rules consistently:
 - Working-paper author lines must begin with `With`, followed by the co-authors only, for example: `With A. Name, B. Name, and C. Name`.
 - If working-paper co-author names have not yet been confirmed, use a clearly marked neutral placeholder such as `With [co-author names]`; never invent names.
 - Working-paper status lines should be concise, such as `Working paper`, `Under review`, or `Manuscript in preparation`.
-- Keep working-paper titles as plain text unless a verified public draft is available. Aim for 100–150 words per English abstract.
+- Keep working-paper titles as plain text unless a verified public draft is available. Summarise each working paper in 100–150 English words. Cover the research question, approach, main findings and contribution. When drafts differ, include only findings supported across versions.
 - Use `Work in progress` for articles that are still being written. These entries
-  should show only the paper title and a confirmed `With ...` co-author line;
-  omit links, status lines, expandable panels, and descriptions.
+  should show only the paper title and a confirmed `With ...` co-author line.
+  Omit links, status lines, expandable panels and descriptions.
 - Publication author lines should follow the published author order. Bold `J. Chen` in every publication. Use superscript `*` for corresponding author and `#` for co-first author, with the author note directly below the `Publications` heading.
 - Publication status lines should give the journal, volume, article or page number, and year when available.
-- Expanded descriptions should read like concise abstracts. They should explain the research context or question, the approach, the main result, and the contribution in clear prose.
-- Put a separate `Abstract` control beside the status or citation on desktop and below it on mobile. It should expand and collapse the summary on the page. Keep the title independent of this control.
+- For `Publications`, use the complete abstract from the journal’s version of record. Verify the title and DOI against the published article. Preserve the original wording, spelling, numbers, units, symbols and paragraph structure. Only adjust HTML markup for faithful display. Never shorten, paraphrase or apply the working-paper word limit to published abstracts. If the final text is unavailable, flag it for verification and do not present a summary as the published abstract.
+- Put a separate `Abstract` control beside the status or citation on desktop and below it on mobile. It should expand and collapse the text on the page. Keep the title independent of this control.
 - Link each published title to its verified DOI or publisher page. Link each conference title to the official abstract or programme entry, or to an institutional abstract record when needed. Open title links in a new tab and mark them with a small ↗. Keep titles without verified destinations plain.
 - Keep author lines, publication citations, and conference details as text. Omit trailing links, DOI labels, and separate “Read the article” prompts.
 - For each conference entry, show the title, authors, and a line listing the presentation format (oral or poster), meeting name and year, then city and state or country. End the line at the location. Omit presentation numbers from the visible line and omit expandable abstracts.
-- The public CV keeps paper entries free of external links. Preserve verified conference, report, and op-ed links in the CV. Check the webpage and CV separately when updating both.
+
+## Public CV
+
+- Include `Working Papers` and `Publications` as citations. Omit the entire `Work in progress` section and its entries from the CV. Keep them on the Research page.
+- Keep the entire CV free of clickable links, including the header, publications, conferences, technical reports and op-eds. Show the email address and homepage address as ordinary text. Omit hyperlink styling, link labels and external-link icons.
+- Use consistent text formatting for entries of the same kind. End conference citations at the location. Keep the presentation format and omit trailing presentation codes.
+- When updating the CV, edit `../my_CV/main.tex`, rebuild `../my_CV/main.pdf` and synchronise `assets/Jiajing_Chen_CV.pdf`. Check the rendered pages, verify zero PDF link annotations and confirm the two PDFs match. Keep the website’s CV download link and verified web links active.
 
 ## Engagement Page Format
 

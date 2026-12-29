@@ -181,18 +181,31 @@
             <details class="paper-details">
               <summary aria-describedby="ais-resolution">Abstract</summary>
               <p>
-                Researchers often keep only a fraction of Automatic
-                Identification System (AIS) records to reduce the cost of
-                estimating shipping emissions. Using data from more than 5,000
-                vessels in China&rsquo;s Greater Bay Area, we tested how the
-                interval between retained observations affects emissions
-                estimates. Longer intervals led to larger underestimates, mainly
-                because dropping observations at the start and end of each
-                trajectory shortened the time represented in the inventory.
-                In air quality simulations, hourly sampling lowered estimated
-                NO<sub>x</sub> and SO<sub>2</sub> concentrations much more in
-                some locations near ports and shipping lanes than the regional
-                averages suggested.
+                High-frequency Automatic Identification System (AIS) data support
+                shipping emission inventory development and air-quality
+                assessments. These data are often thinned to reduce storage and
+                processing demands, but implications for inventory accuracy and
+                modeled air quality remain unclear. We analyze 33,804 continuous
+                AIS trajectories from 5,016 vessels in China&rsquo;s Greater Bay
+                Area and separate the effects of thinning on emission estimates
+                into changes in the activity time captured and the mean emission
+                rate. When fixed-window subsampling did not retain trajectory end
+                points, regional CO<sub>2</sub> emissions decreased by 1.9%, 6.2%,
+                and 12.9% at 10-, 30-, and 60 min intervals, mainly through lost
+                activity time. Retaining end points without adding records
+                restored activity time, reducing the 60 min regional change to
+                &minus;1.6% for CO<sub>2</sub> and &minus;1.7% for
+                NO<sub><i>x</i></sub>. For passenger and towing vessels,
+                overestimates within trajectories offset underestimates near their
+                boundaries, so small net changes concealed substantial rate
+                errors. Paired air-quality simulations of the unanchored 60 min
+                inventory showed mean relative concentration changes of
+                &minus;5.05% for NO<sub><i>x</i></sub> and &minus;3.79% for
+                SO<sub>2</sub> across marine grid-hours. Corridor-scale emission
+                deficits persisted after transport and chemistry, while localized
+                errors near ports were smoothed. These findings emphasize sampling
+                intervals, end point handling, record selection, and assessment of
+                spatial errors alongside regional emission totals.
               </p>
             </details>
           </div>
@@ -221,18 +234,31 @@
             <details class="paper-details">
               <summary aria-describedby="smart-port-logistics">Abstract</summary>
               <p>
-                Reliable vessel traffic flow prediction is essential for proactive
-                port management, but real-world applications are challenged by
-                heterogeneous inputs, noisy multi-scale dynamics, rapidly changing
-                port-network structures, and sparse observations. This study
-                develops a Hierarchical Adaptive Spatio-Temporal Transformer
-                (HAST-Former) that integrates feature alignment, multi-scale
-                temporal guidance, adaptive spatial graph convolution, and
-                spatio-temporal self-attention. Evaluations using AIS-derived data
-                from Shanghai and Zhoushan show consistent improvements over
-                leading benchmarks, including stronger performance in high-variance
-                and long-horizon scenarios. The framework provides a robust basis
-                for vessel traffic forecasting and data-driven smart port logistics.
+                Reliable vessel traffic flow (VTF) prediction is essential for
+                proactive port management and maritime safety. However, current
+                VTF prediction paradigms are hindered by four critical challenges:
+                (1) heterogeneity among the retained prediction inputs, including
+                vessel counts, spatial descriptors, and temporal indicators; (2)
+                multi-scale noise in non-stationary temporal dynamics; (3) rapid
+                topological shifts in port networks; and (4) temporal observation
+                sparsity impacting long-horizon prediction robustness. To address
+                these limitations, we propose a Hierarchical Adaptive
+                Spatio-Temporal Transformer (HAST-Former). The approach integrates
+                four specialized modules: (1) a Data Embedding Layer (DEL) to
+                align vessel counts, spatial descriptors, and temporal indicators
+                into a common latent space; (2) a Multi-Scale Temporal Guidance
+                (MSTG) module to suppress recording noise while capturing
+                hierarchical temporal patterns; (3) an Adaptive Spatial Graph
+                Convolution (ASGC) module to reconstruct port topologies based on
+                real-time traffic states; and (4) a Spatio-Temporal Self-Attention
+                (STSA) mechanism with partitioned heads and relative temporal
+                biases (ALiBi) to ensure stable long-horizon prediction under
+                sparse and noisy observed conditions. Extensive evaluations on
+                large-scale datasets from Shanghai and Zhoushan ports demonstrate
+                that HAST-Former consistently outperforms state-of-the-art
+                baselines. These results demonstrate the effectiveness and
+                robustness of the proposed method and highlight its potential for
+                smart port logistics applications.
               </p>
             </details>
           </div>
@@ -261,18 +287,29 @@
             <details class="paper-details">
               <summary aria-describedby="dual-graph-networks">Abstract</summary>
               <p>
-                Accurate vessel traffic flow forecasting is complicated by
-                interacting spatial and temporal patterns and by both
-                deterministic and stochastic influences. This study develops a
-                Parallel Spatiotemporal Attention framework that combines
-                multi-view temporal convolutional networks, long short-term
-                memory units, and dual graphs representing geographic proximity
-                and functional similarity. A constraint-aware cross-attention
-                mechanism incorporates waterway connectivity and Automatic
-                Identification System data quality. Cross-port experiments in
-                Zhoushan and Shanghai show that the framework consistently
-                outperforms leading benchmarks and can support data-driven
-                maritime traffic management.
+                Accurate forecasting of vessel traffic flow is vital for
+                intelligent maritime operations, yet it is challenged by complex
+                spatiotemporal dependencies and a mix of deterministic and
+                stochastic influences. To address these challenges, this study
+                proposes the Parallel Spatiotemporal Attention (PSTA) framework
+                which introduces the following three key innovations. First, in
+                terms of architectural design, PSTA employs a parallel temporal
+                backbone that couples multi-view Temporal Convolutional Networks
+                (TCNs) with Long Short-Term Memory (LSTM) units and a dual-graph
+                spatial module that captures complex topology through geographic
+                proximity and functional similarity. Second, this study proposes a
+                constraint-aware fusion mechanism that utilizes a
+                temporal-to-spatial cross-attention module with a masking strategy
+                to embed waterway connectivity and AIS data quality, ensuring that
+                the integration of spatiotemporal features follows the actual
+                layout of the water network. Finally, this study provides
+                domain-specific insights through cross-port validation on two
+                distinct typologies (Zhoushan and Shanghai ports), revealing how
+                modeling requirements shift across different port environments.
+                Extensive experiments demonstrate that PSTA consistently
+                outperforms state-of-the-art benchmarks. The results highlight its
+                potential to support data-driven decision-making in maritime
+                traffic management.
               </p>
             </details>
           </div>
