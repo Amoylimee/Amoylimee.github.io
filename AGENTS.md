@@ -70,7 +70,8 @@ Apply these rules consistently:
 - Publication author lines should follow the published author order. Bold `J. Chen` in every publication. Use superscript `*` for corresponding author and `#` for co-first author, with the author note directly below the `Publications` heading.
 - Publication status lines should give the journal, volume, article or page number, and year when available.
 - Expanded descriptions should read like concise abstracts. They should explain the research context or question, the approach, the main result, and the contribution in clear prose.
-- Do not show inactive materials text such as `Paper · Code · Slides — placeholders`. Add paper, code, data, slides, or supplementary-material links only when real URLs are available.
+- Keep all paper entries in `Working Papers`, `Work in progress`, and `Publications` free of external links on both the Research page and the public CV. Omit DOI, publisher, and PDF links, separate “Read the article” prompts, and placeholder links. Keep the full citation and the website’s expandable abstracts.
+- When updating a paper, check the rendered page and the downloadable CV for links in paper entries. Conference programmes, reports, and op-eds may still link to verified sources.
 
 Place `Conferences` after `Publications`. Include confirmed oral and poster presentations, identify the presentation format, and separate the presentation title from the conference name with a comma.
 
