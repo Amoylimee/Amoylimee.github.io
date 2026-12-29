@@ -46,8 +46,8 @@ Use the name `Jeremy Jiajing Chen` consistently and `JJ` for the favicon or comp
 
 ## Research Page Format
 
-Keep the Research page organised into `Working Papers`, `Work in progress`, and
-`Publications`, in that order.
+Keep the Research page organised into `Working Papers`, `Work in progress`,
+`Publications`, and `Conferences`, in that order.
 
 Use the same expandable paper-entry structure for `Working Papers` and
 `Publications`. Each entry should contain:
@@ -64,16 +64,18 @@ Apply these rules consistently:
 - Working-paper author lines must begin with `With`, followed by the co-authors only, for example: `With A. Name, B. Name, and C. Name`.
 - If working-paper co-author names have not yet been confirmed, use a clearly marked neutral placeholder such as `With [co-author names]`; never invent names.
 - Working-paper status lines should be concise, such as `Working paper`, `Under review`, or `Manuscript in preparation`.
+- Keep working-paper titles as plain text unless a verified public draft is available. Aim for 100–150 words per English abstract.
 - Use `Work in progress` for articles that are still being written. These entries
   should show only the paper title and a confirmed `With ...` co-author line;
-  they should not include a status line, expandable panel, or description.
+  omit links, status lines, expandable panels, and descriptions.
 - Publication author lines should follow the published author order. Bold `J. Chen` in every publication. Use superscript `*` for corresponding author and `#` for co-first author, with the author note directly below the `Publications` heading.
 - Publication status lines should give the journal, volume, article or page number, and year when available.
 - Expanded descriptions should read like concise abstracts. They should explain the research context or question, the approach, the main result, and the contribution in clear prose.
-- Keep all paper entries in `Working Papers`, `Work in progress`, and `Publications` free of external links on both the Research page and the public CV. Omit DOI, publisher, and PDF links, separate “Read the article” prompts, and placeholder links. Keep the full citation and the website’s expandable abstracts.
-- When updating a paper, check the rendered page and the downloadable CV for links in paper entries. Conference programmes, reports, and op-eds may still link to verified sources.
-
-Place `Conferences` after `Publications`. Include confirmed oral and poster presentations, identify the presentation format, and separate the presentation title from the conference name with a comma.
+- Put a separate `Abstract` control beside the status or citation on desktop and below it on mobile. It should expand and collapse the summary on the page. Keep the title independent of this control.
+- Link each published title to its verified DOI or publisher page. Link each conference title to the official abstract or programme entry, or to an institutional abstract record when needed. Open title links in a new tab and mark them with a small ↗. Keep titles without verified destinations plain.
+- Keep author lines, publication citations, and conference details as text. Omit trailing links, DOI labels, and separate “Read the article” prompts.
+- For each conference entry, show the title, authors, and a line listing the presentation format (oral or poster), meeting name and year, then city and state or country. End the line at the location. Omit presentation numbers from the visible line and omit expandable abstracts.
+- The public CV keeps paper entries free of external links. Preserve verified conference, report, and op-ed links in the CV. Check the webpage and CV separately when updating both.
 
 ## Engagement Page Format
 
