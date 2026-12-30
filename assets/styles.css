@@ -143,12 +143,41 @@ a {
   margin: 0 0 18px;
 }
 
-.profile-links {
-  margin-top: 27px;
+.profile-links,
+.profile-links > span {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  column-gap: 30px;
 }
 
-.profile-links p {
-  margin-bottom: 13px;
+.profile-links {
+  margin-top: 27px;
+  font-size: 16px;
+}
+
+.profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  text-decoration: none;
+}
+
+.profile-links img {
+  width: 20px;
+  height: 20px;
+}
+
+.profile-links a:is(:hover, :focus-visible) {
+  color: #005288;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.profile-links a:focus-visible {
+  outline: 2px solid #1a5a7a;
+  outline-offset: 4px;
 }
 
 .home-update {
